@@ -8,9 +8,10 @@ I've spent 16+ years in tech, from engineering and architecture to technology le
 
 | Project | What it is |
 |---|---|
+| **Stealth** | AI-powered learning for children. |
+| **[Thought Bench](https://thought-bench.appskill.tech)** | A personal workspace for early project ideas |
 | **[Pallanguzhi](https://pallanguzhi.onepointfivepixels.com)** | The traditional South Indian seed-sowing game. Free, ad-free and fully playable offline. |
 | **[Ashta Chamma](https://ashta-chamma.onepointfivepixels.com)** | The cowrie-shell race game for 2–4 players, with three AI levels, pass-and-play and private online rooms. |
-| **Stealth** | AI-powered learning for children. |
 
 The games are made under **One Point Five Pixels**, an independent studio in Bengaluru.
 
