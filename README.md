@@ -2,7 +2,11 @@
 
 **Founder & CTO at [Appskill Technologies](https://appskill.tech) · Independent game and product builder**
 
-I've spent 16+ years in tech, from engineering and architecture to technology leadership. Today I build AI-first SaaS products, and mobile games that bring traditional Indian board games to the phone.
+I build and scale software products, engineering platforms, and AI-powered systems.
+
+Over 16 years in technology, I've worked across architecture, engineering leadership, and product development, from enterprise-scale consumer platforms to independently built products.
+
+Currently focused on AI-first products, agentic engineering workflows, and bringing traditional Indian games to digital platforms.
 
 ## What I'm building
 
